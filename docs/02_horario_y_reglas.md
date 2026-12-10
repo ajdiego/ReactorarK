@@ -15,7 +15,7 @@
 | 14:30–15:30 | **Bloque 2: Matemáticas** |
 | 15:30–15:40 | Pausa sin pantalla |
 | 15:40–16:30 | **Bloque 3: rotativo** |
-| 16:30–17:00 | **Recuperación**: cerrar todo, escribir lo aprendido y registrar horas en `registro/` |
+| 16:30–17:00 | **Recuperación en Obsidian**: nota diaria escrita sin mirar + notas de concepto |
 
 ### Bloque 3 rotativo
 | Lunes | Martes | Miércoles | Jueves | Viernes |

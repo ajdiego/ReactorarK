@@ -7,6 +7,7 @@ Marca cada casilla al completarla. **Hazlas en orden.**
 - [ ] 2. Instalar Python (marcar "Add Python to PATH") y comprobar con `python --version`.
 - [ ] 3. Instalar VS Code + extensión "Python".
 - [ ] 4. Instalar Anki (PC y móvil) y descargar un mazo de las palabras más frecuentes del inglés.
+- [ ] 4b. Instalar **Obsidian**, crear la bóveda `GENESIS` con sus carpetas y copiar las plantillas (ver `docs/05_obsidian.md`).
 - [ ] 5. **Línea base de inglés:** test EF SET (gratuito). Anotar el resultado en `registro/linea_base.md`.
 - [ ] 6. **Línea base de matemáticas:** pruebas de unidad de Khan Academy (Aritmética, Preálgebra, Álgebra 1). Anotar los resultados.
 - [ ] 7. **Lección 1:** calculadora de interés compuesto + 4 retos (`fase1/mes1/LECCION_01.md`).

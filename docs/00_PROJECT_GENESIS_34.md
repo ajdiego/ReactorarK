@@ -31,6 +31,7 @@ Reducir la distancia entre lo que soy capaz de imaginar y lo que soy capaz de co
 - **Primero sin IA:** intento propio antes de pedir ayuda; pido pistas, no soluciones (Bastani et al., 2025, *PNAS*).
 - **Sueño y familia son restricciones duras**, no variables de ajuste.
 - **Por cada hora de planificación, 10 horas de práctica.**
+- **Congelación de herramientas:** durante la Fase 1 no se añaden herramientas nuevas fuera del stack definido.
 
 ## 3. Arquitectura: 4 capas más gobierno
 
@@ -43,7 +44,7 @@ Reducir la distancia entre lo que soy capaz de imaginar y lo que soy capaz de co
 | **4 · Patrimonio y legado** | PG08 Legacy + finanzas personales | Desde el día 1 (fondo de emergencia, inversión pasiva) |
 
 **PG01 Mind of Genius:** módulo de lectura, 1 biografía por trimestre, máximo 1 h por semana, con una ficha de lecciones aplicables.
-**PG04 Augmented Intelligence:** por ahora, una base de conocimiento en Markdown dentro de este repositorio. Los agentes y el "Jarvis" vendrán a partir del año 3.
+**PG04 Augmented Intelligence:** etapa 1 = **Obsidian** como memoria externa y base de conocimiento (ver `05_obsidian.md`). Los agentes y el "Jarvis" vendrán a partir del año 3, sobre esa misma base.
 
 ## 4. Orden de los motores financieros
 
@@ -71,7 +72,7 @@ Reducir la distancia entre lo que soy capaz de imaginar y lo que soy capaz de co
 
 | Etapa | Herramientas |
 |---|---|
-| Meses 1–6 | Python, VS Code, Git y GitHub, pandas, numpy, matplotlib, CSV |
+| Meses 1–6 | Python, VS Code, Git y GitHub, pandas, numpy, matplotlib, CSV · **Anki** (memoria) · **Obsidian** (conocimiento) |
 | Meses 7–12 | + scipy, statsmodels, DuckDB, pytest, Jupyter |
 | Año 2 | + scikit-learn, Streamlit, API de bróker (paper trading) |
 | Año 3 o más | PostgreSQL, FastAPI, cloud, agentes y RAG, solo si hace falta |
