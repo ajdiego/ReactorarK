@@ -6,15 +6,17 @@
 - Capital para invertir: **10.000 USD**
 - Pérdida máxima asumible declarada: **5.000 USD (50%)**
 - Fondo de emergencia actual: **2 meses** de gastos
-- Gastos mensuales: **_____ USD** ← pendiente
+- Gastos mensuales: **600 USD**
+- Fondo de emergencia actual: 2 × 600 = **1.200 USD**
 
-## Estructura
-| Bolsa | % | Monto | Regla |
+## Estructura (decidida con gastos de 600 USD al mes)
+| Bolsa | Monto | % de 10.000 | Regla |
 |---|---|---|---|
-| Completar fondo de emergencia (meta: 3–4 meses, luego 6) | 10–20% | 1.000–2.000 | **Primero** |
-| Núcleo pasivo diversificado y de bajo costo | 60–70% | 6.000–7.000 | Comprar y mantener; es el benchmark personal |
-| Capital experimental | 10–15% | 1.000–1.500 | **Bloqueado** hasta superar la puerta de paper trading. Si pierde un 25%, se detiene y se revisa |
-| Formación | ~5% | ~500 | Tutor, libros, datos |
+| Completar el fondo de emergencia hasta 6 meses | 2.400 | 24% | **Primero.** Cuenta líquida y segura, separada de las inversiones |
+| Núcleo pasivo diversificado y de bajo costo | 6.000 | 60% | Comprar y mantener; es el benchmark personal |
+| Capital experimental | 1.100 | 11% | **Bloqueado** hasta superar la puerta de paper trading. Si pierde un 25% (275 USD), se detiene y se revisa |
+| Formación (año 1) | 500 | 5% | Tutor de inglés, libros, datos |
+| **Total** | **10.000** | **100%** | |
 
 ## Reglas
 1. Los gastos familiares nunca dependen de ganancias especulativas.
@@ -24,5 +26,7 @@
 5. Aversión a la pérdida (Kahneman y Tversky): decidir las reglas **antes**, no durante una caída.
 
 ## Fondo de emergencia
-- Meta mínima: 3 meses × gastos = _____ USD
-- Falta: _____ USD
+- Meta: 6 meses × 600 = **3.600 USD**
+- Actual: 1.200 USD · **Falta: 2.400 USD**
+- Dónde: cuenta de ahorros o depósito de disponibilidad inmediata en una entidad solvente, cubierta por el seguro de depósitos (COSEDE). Verificar el límite de cobertura vigente.
+- Se usa **solo** para emergencias reales (salud, pérdida de ingresos, reparaciones imprescindibles). Si se usa, se repone primero.

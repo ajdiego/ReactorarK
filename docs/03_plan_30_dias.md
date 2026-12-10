@@ -10,7 +10,8 @@ Marca cada casilla al completarla. **Hazlas en orden.**
 - [ ] 5. **Línea base de inglés:** test EF SET (gratuito). Anotar el resultado en `registro/linea_base.md`.
 - [ ] 6. **Línea base de matemáticas:** pruebas de unidad de Khan Academy (Aritmética, Preálgebra, Álgebra 1). Anotar los resultados.
 - [ ] 7. **Lección 1:** calculadora de interés compuesto + 4 retos (`fase1/mes1/LECCION_01.md`).
-- [ ] 8. Anotar los gastos mensuales en `docs/04_capital_y_riesgo.md`.
+- [x] 8. Gastos mensuales anotados (600 USD).
+- [ ] 8b. Mover 2.400 USD a la cuenta del fondo de emergencia.
 - [ ] 9. Pedir por escrito a la empresa: aprobación para trabajos externos y si financian formación.
 - [ ] 10. Primera revisión semanal (viernes) en `registro/registro_semanal.md`.
 

@@ -97,7 +97,7 @@ Ver `04_capital_y_riesgo.md`. Resumen: completar el fondo de emergencia primero,
 - **Sueño:** objetivo de 7 h (de 22:00 a 05:00).
 
 ## 10. Información pendiente
-- [ ] Gastos mensuales (para dimensionar el fondo de emergencia).
+- [x] Gastos mensuales: 600 USD → fondo de emergencia de 6 meses = 3.600 USD (faltan 2.400).
 - [ ] Línea base de matemáticas (semana 1).
 - [ ] Línea base de inglés (semana 1).
 - [ ] Presupuesto mensual para formación y datos.
